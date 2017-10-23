@@ -1,4 +1,4 @@
-Session Form
-Listing Search/Index
-Listing Show
-Review Form
+* Session Form
+* Listing Search/Index
+* Listing Show
+* Review Form
