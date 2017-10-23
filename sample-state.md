@@ -1,27 +1,27 @@
-`{
-  entities: {
-    // add bookings join table
-    listings: {
-      1: {
-        id: 1,
-        title: "Private room",
-        host_id: 10,
-          // integer, foreign key to users
-        availability: 10/20/2017, 10/25/2017,
-          // date the listing is available
-        image_url: "muscache.com/im/pictures/90157089",
-        price: 85,
-          // integer
-        location: "Los Angeles, California",
-        guests: 4,
-          // integer
-        bedrooms: 2,
-          // integer
-        beds: 2,
-          // integer
-        bath: 2
-          // integer
-      },
+> {
+>  entities: {
+>    // add bookings join table
+>    listings: {
+>      1: {
+>        id: 1,
+>        title: "Private room",
+>        host_id: 10,
+>          // integer, foreign key to users
+>        availability: 10/20/2017, 10/25/2017,
+>          // date the listing is available
+>        image_url: "muscache.com/im/pictures/90157089",
+>        price: 85,
+>          // integer
+>        location: "Los Angeles, California",
+>        guests: 4,
+>          // integer
+>        bedrooms: 2,
+>          // integer
+>        beds: 2,
+>          // integer
+>        bath: 2
+>          // integer
+>      },
       2: {
         id: 2,
         title: "Full house",
@@ -130,4 +130,4 @@
     booked_listing_ids: []
       // array of booked listings (trips)
   }
-}`
+}
