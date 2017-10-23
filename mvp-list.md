@@ -1,5 +1,5 @@
+# MVP List
 BnBees, an AirBnB clone, is a web application that allows users to search and book nights at Honey farms. Users can search for listings by location, by availability and by the Google Maps feature and review booked listings.
-
 ## 1. User Sign Up, Sign In, and Demo Login
 ## 2. A production README
 ## 3. Hosting on Heroku
